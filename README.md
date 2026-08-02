@@ -3,6 +3,7 @@
 A single-file Python tool that emulates a small-business **Cisco ASA edge firewall**, streaming realistic syslog to a file at ~5 events/second. It produces a mostly-inert ("benign") background of traffic and lets you **manually inject six attacker scenarios (IOC/IOA)** on demand, so you can point your own IDS/IPS/SIEM at the log and run blue-team detection training.
 
 Standard library only — no installs. Runs on Python 3.8+.
+
 All code is heavily commented for explanation.
 
 There is also a companion file **Basic_IDS.py** Which detects 2 of the 6 classes.

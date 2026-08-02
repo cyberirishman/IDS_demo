@@ -6,6 +6,7 @@ Standard library only — no installs. Runs on Python 3.8+.
 
 There is also a companion file Basic_IDS.py Which detects 2 of the 6 classes.
 Students should use the readme to build a full 6 class detector as a capstone project
+
 ---
 
 ## 1. The emulated environment
